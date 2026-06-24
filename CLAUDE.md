@@ -23,6 +23,18 @@
 - [docs/RECOMMENDATIONS.md](docs/RECOMMENDATIONS.md) — улучшения и безопасность
 - [README.md](README.md) — описание для людей
 
+## Agent docs (.claude-docs/)
+
+Углублённая база знаний для агентов (читать по необходимости из
+[.claude-docs/index.md](.claude-docs/index.md)):
+
+| Файл                                                 | Когда читать                                                |
+|------------------------------------------------------|-------------------------------------------------------------|
+| [.claude-docs/index.md](.claude-docs/index.md)       | Таблица маршрутизации — начни отсюда, если не уверен        |
+| [.claude-docs/gotchas.md](.claude-docs/gotchas.md)   | Перед правкой кода — нетривиальные ловушки и «так задумано» |
+| [.claude-docs/glossary.md](.claude-docs/glossary.md) | Встретил непонятное имя/сервис-id/аббревиатуру              |
+| [.claude-docs/context.md](.claude-docs/context.md)   | Кто вызывает сервис, модель угроз, статус легаси-решений    |
+
 ## Структура
 
 ```
